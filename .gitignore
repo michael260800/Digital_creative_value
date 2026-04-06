@@ -1,0 +1,11 @@
+.env
+.env.local
+.env.*.local
+/vendor
+/node_modules
+/.vscode
+.DS_Store
+*.log
+storage/logs/*
+bootstrap/cache/*
+.phpunit.result.cache
